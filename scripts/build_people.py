@@ -13,7 +13,7 @@ T = {
         portrait="Portrait of {}", email="Email", profile="Institutional profile",
         learn_more="Learn more", currently="Currently: {}", now="Now: {}",
         doctoral="Doctoral candidates", phd_role="Ph.D. candidate, {{< var org.short >}}",
-        students="Student assistants",
+        students="Student assistants", project_seminar="Project seminar",
         alumni="Alumni",
         alumni_intro="Former researchers and students supervised by {{< var pi.name >}}, including those supervised before he joined Friedrich Schiller University Jena. A dagger (†) marks co-supervision as second supervisor.",
         g_researchers="Former researchers", g_doctoral="Doctoral alumni",
@@ -29,7 +29,7 @@ T = {
         portrait="Porträt von {}", email="E-Mail", profile="Profil der Einrichtung",
         learn_more="Mehr erfahren", currently="Heute: {}", now="Heute: {}",
         doctoral="Promovierende", phd_role="Promotion, {{< var org.short >}}",
-        students="Studentische Hilfskräfte",
+        students="Studentische Hilfskräfte", project_seminar="Projektseminar",
         alumni="Alumni",
         alumni_intro="Ehemalige wissenschaftliche Mitarbeitende sowie Studierende, die von {{< var pi.name >}} betreut wurden, auch vor seinem Wechsel an die Friedrich-Schiller-Universität Jena. Ein Kreuz (†) kennzeichnet eine Betreuung als Zweitgutachter.",
         g_researchers="Ehemalige wissenschaftliche Mitarbeitende", g_doctoral="Promovierte Alumni",
@@ -99,6 +99,12 @@ STUDENTS = [
          role={"en": "Student tutor", "de": "Studentische Tutorin"}),
     dict(id="nour-ogeiz", name="Nour Ogeiz", email="nour.ogeiz@uni-jena.de",
          role={"en": "Student assistant", "de": "Studentische Hilfskraft"}),
+]
+
+# Students in the current MSc project seminar.
+PROJECT_SEMINAR = [
+    "Sara Günther", "Ecem Aygen", "Chloe Bovim", "Eren Baksi",
+    "Ana Koprowski", "Paulina Wiegand", "David Redmer", "Evangelia Sofia Kornaraki",
 ]
 
 # Alumni ----------------------------------------------------------------------
@@ -342,6 +348,8 @@ description: "{t["description"]}"
     parts.append(f'## {t["students"]}\n')
     for s in STUDENTS:
         parts.append(row(s["id"], s["name"], s["role"][lang], email=s["email"]))
+    seminar = "\n".join(f"- {n}" for n in PROJECT_SEMINAR)
+    parts.append(f'## {t["project_seminar"]}\n\n::: {{.thesis-list .thesis-list-compact}}\n{seminar}\n:::\n')
     parts.append(f'## {t["alumni"]}\n\n{t["alumni_intro"]}\n\n### {t["g_researchers"]} {{.alumni-group}}\n')
     for r in RESEARCHERS:
         parts.append(row(r["id"], r["name"], r["role"][lang], r["now"][lang], r["links"]))

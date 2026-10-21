@@ -213,6 +213,19 @@ Studentische Hilfskraft
 
 :::
 
+## Projektseminar
+
+::: {.thesis-list .thesis-list-compact}
+- Sara Günther
+- Ecem Aygen
+- Chloe Bovim
+- Eren Baksi
+- Ana Koprowski
+- Paulina Wiegand
+- David Redmer
+- Evangelia Sofia Kornaraki
+:::
+
 ## Alumni
 
 Ehemalige wissenschaftliche Mitarbeitende sowie Studierende, die von {{< var pi.name >}} betreut wurden, auch vor seinem Wechsel an die Friedrich-Schiller-Universität Jena. Ein Kreuz (†) kennzeichnet eine Betreuung als Zweitgutachter.

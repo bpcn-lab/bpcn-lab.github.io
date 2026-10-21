@@ -213,6 +213,19 @@ Student assistant
 
 :::
 
+## Project seminar
+
+::: {.thesis-list .thesis-list-compact}
+- Sara Günther
+- Ecem Aygen
+- Chloe Bovim
+- Eren Baksi
+- Ana Koprowski
+- Paulina Wiegand
+- David Redmer
+- Evangelia Sofia Kornaraki
+:::
+
 ## Alumni
 
 Former researchers and students supervised by {{< var pi.name >}}, including those supervised before he joined Friedrich Schiller University Jena. A dagger (†) marks co-supervision as second supervisor.
