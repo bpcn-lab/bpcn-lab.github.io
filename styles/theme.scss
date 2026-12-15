@@ -315,6 +315,39 @@ details.pub-year[open] > summary::before { transform: rotate(45deg); }
 details.pub-year > summary h2 { margin: 0; padding: 0.35rem 0; font-size: 1.5rem; }
 details.pub-year > summary:hover h2 { color: $brand-link; }
 
+/* ---- News (home page): thumbnail beside a short story ------------------ */
+.news-item {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  background: $brand-surface;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+.news-thumb {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+.news-body > p { margin: 0.35rem 0; }
+.news-meta {
+  color: $brand-muted;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+#quarto-document-content .news-body h3 { margin: 0.15rem 0 0.4rem; font-size: 1.12rem; line-height: 1.3; }
+.news-body h3 a { color: $fsu-blue; text-decoration: none; }
+.news-body h3 a:hover { text-decoration: underline; }
+.news-links { font-size: 0.9rem; margin-top: 0.5rem; }
+@media (max-width: 600px) {
+  .news-item { grid-template-columns: 1fr; }
+}
+
 /* ---- Funding logos ---------------------------------------------------- */
 .funding-grid {
   display: flex;

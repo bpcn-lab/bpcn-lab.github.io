@@ -37,6 +37,26 @@ toc: false
 
 Die **{{< var org.name >}}** ({{< var org.short >}}) gehört zum [Institut für Psychologie]({{< var contact.institute_url >}}) der [{{< var org.faculty >}}]({{< var contact.faculty_url >}}) an der [{{< var org.university >}}]({{< var contact.university_url >}}). Wir untersuchen, wie das Gehirn Wahrnehmung, Gedächtnis und Kognition ermöglicht, mit Schwerpunkten auf Objekt- und Personenerkennung, dem Zusammenspiel von Wahrnehmung und Gedächtnis sowie prädiktiven neuronalen Prozessen.
 
+## Neuigkeiten
+
+::: {.news-item}
+<img class="news-thumb" src="../assets/news/2026-12-primary-recall.jpg" alt="Standbild aus unserem Studienvideo: Eine Person in einem Café stellt sich in einer Gedankenblase ein vertrautes Gesicht vor." width="600" height="360" loading="lazy">
+
+::: {.news-body}
+::: {.news-meta}
+14\. Dezember 2026 · *Primary*
+:::
+
+### [Recalling a familiar face reactivates visual patterns across the brain](https://theprimary.com/science/2026-12-14/recalling-familiar-face-visual-brain-patterns)
+
+Schließen Sie die Augen und stellen Sie sich ein berühmtes Gesicht vor: Ihr Gehirn erinnert sich nicht nur daran, es ruft auch einige der visuellen Muster wieder auf, die es beim tatsächlichen Sehen dieses Gesichts nutzt. *Primary* berichtet über unsere neue EEG-Studie, die verfolgt, wie sich Vertrautheit entfaltet, wenn ein Gesicht aus dem Gedächtnis abgerufen wird (Dinç, Shi und Kovács, 2026).
+
+::: {.news-links}
+[Zum Artikel](https://theprimary.com/science/2026-12-14/recalling-familiar-face-visual-brain-patterns) (auf Englisch) · [Preprint](https://doi.org/10.64898/2026.09.21.753245) · [Video ansehen]({{< var paths.assets >}}/media/preprint-dinc-2026.mp4)
+:::
+:::
+:::
+
 ## Forschungsthemen
 
 ::: {.card-grid}

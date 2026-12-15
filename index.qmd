@@ -37,6 +37,26 @@ toc: false
 
 The **{{< var org.name >}}** ({{< var org.short >}}) is part of the [Institute of Psychology]({{< var contact.institute_url >}}) in the [{{< var org.faculty >}}]({{< var contact.faculty_url >}}) at [{{< var org.university >}}]({{< var contact.university_url >}}). We study how the brain supports perception, memory, and cognition, with a focus on object and person recognition, the interaction between perception and memory, and predictive neural processes.
 
+## News
+
+::: {.news-item}
+<img class="news-thumb" src="/assets/news/2026-12-primary-recall.jpg" alt="Still from our study video: a person in a café pictures a familiar face in a thought bubble." width="600" height="360" loading="lazy">
+
+::: {.news-body}
+::: {.news-meta}
+14 December 2026 · *Primary*
+:::
+
+### [Recalling a familiar face reactivates visual patterns across the brain](https://theprimary.com/science/2026-12-14/recalling-familiar-face-visual-brain-patterns)
+
+Close your eyes and picture a famous face, and your brain does more than remember it: it replays some of the same visual patterns it uses when you actually see that face. *Primary* covers our new EEG study, which tracks how familiarity unfolds when a face is recalled from memory (Dinç, Shi & Kovács, 2026).
+
+::: {.news-links}
+[Read the article](https://theprimary.com/science/2026-12-14/recalling-familiar-face-visual-brain-patterns) · [Preprint](https://doi.org/10.64898/2026.09.21.753245) · [Watch the video]({{< var paths.assets >}}/media/preprint-dinc-2026.mp4)
+:::
+:::
+:::
+
 ## Research themes
 
 ::: {.card-grid}
